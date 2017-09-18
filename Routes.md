@@ -23,3 +23,10 @@
 ----
 * /login
 * /signup
+* /users/:user_id - profile page has reservations + reviews list
+* /search - restaurant search index
+* /restaurant/:restaurant_id - restaurant show page
+* /restaurants/new - create restaurant
+* /restaurant/:restaurant_id/:edit - edit restaurant
+
+ 
