@@ -2,7 +2,7 @@ Welcome to the tableup wiki!
 
 # TableUp Proposal
 
-[TableUp Heroku](nope) (this link doesn't work yet :P)
+[TableUp Heroku](nope) (To be created.)
 
 * [MVP list](https://github.com/ryan-mapa/tableup/wiki/MVP-List)
 * [Wireframes](https://github.com/ryan-mapa/tableup/wiki/Wireframes)
