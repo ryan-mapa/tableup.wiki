@@ -8,3 +8,25 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
+## restaurants
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null, indexed     |
+| creator_id  | integer   | not null              |
+| city        | string    | not null              |
+| price       | integer   | not null              |
+| rating      | integer   |                       |
+| description | text      | not null              |
+| image_url   | string    |                       |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+##restaurant_images
+
+
+## reservations
+
+
+## reviews
