@@ -27,6 +27,13 @@
 
 
 ## reservations
-
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| user_id       | integer   | not null, indexed, foreign key |
+| restaurant_id | integer   | not null, indexed, foreign key |
+| res_time      | datetime  | not null                       |
+| party_size    | integer   | not null                       |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       
 
 ## reviews
