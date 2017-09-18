@@ -4,7 +4,7 @@ Welcome to the tableup wiki!
 
 [TableUp Heroku](nope) (this link doesn't work yet :P)
 
-* [MVP list](linky)
+* [MVP list](https://github.com/ryan-mapa/tableup/wiki/MVP-List)
 * [Wireframes](linky)
 * [Component Hierarchy](linky)
 * [Sample State](linky)
