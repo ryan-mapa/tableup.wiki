@@ -49,7 +49,7 @@
 | id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, indexed, foreign key |
 | restaurant_id | integer   | not null, indexed, foreign key |
-| res_time      | datetime  | not null                       |
-| party_size    | integer   | not null                       |
+| body          | text      |                                |
+| rating        | integer   | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
