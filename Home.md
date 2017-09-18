@@ -8,5 +8,5 @@ Welcome to the tableup wiki!
 * [Wireframes](https://github.com/ryan-mapa/tableup/wiki/Wireframes)
 * [Component Hierarchy](linky)
 * [Sample State](https://github.com/ryan-mapa/tableup/wiki/State-Shape-Sample)
-* [Routes](linky)
+* [Routes](https://github.com/ryan-mapa/tableup/wiki/Routes)
 * [Schema](https://github.com/ryan-mapa/tableup/wiki/Database-Schema)
