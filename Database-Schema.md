@@ -23,17 +23,33 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-##restaurant_images
-
+## restaurant_images
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| restaurant_id | integer   | not null, indexed, foreign key |
+| image_url     | string    | not null                       |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
 
 ## reservations
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, indexed, foreign key |
 | restaurant_id | integer   | not null, indexed, foreign key |
 | res_time      | datetime  | not null                       |
 | party_size    | integer   | not null                       |
 | created_at    | datetime  | not null                       |
-| updated_at    | datetime  | not null                       
+| updated_at    | datetime  | not null                       |
 
 ## reviews
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id       | integer   | not null, indexed, foreign key |
+| restaurant_id | integer   | not null, indexed, foreign key |
+| res_time      | datetime  | not null                       |
+| party_size    | integer   | not null                       |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
