@@ -1,45 +1,52 @@
 ```javascript
 {
   entities: {
-    chirps: {
+    restaurants: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        author_id: 11,
-        likes: 12,
-        // current_user_likes allows us to know whether to post or delete a user's like!
-        current_user_likes: false
+        name: "Sasaki Sushi",
+        description: "Best sushi in sf...",
+        creator_id: 1,
+        rating: 4.9, //out of 5
+        city: "San Francisco", //Can I remove and Just do SF?
+        Price: 5, //out of 5... pretty sure there is a way I can do a cool bar thing.
+        imagest: [
+          'https://www.opentable.com/img/restimages/107257.jpg',
+          'https://www.opentable.com/img/restimages/107257.jpg',
+          'https://www.opentable.com/img/restimages/107257.jpg'
+        ] //first image is restaurant profil image
       },
       2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        author_id: 25,
-        likes: 45,
-        current_user_likes: true
+        id: 1,
+        name: "Omakase",
+        description: "Best sushi in sf... if you don't count Sasaki and like 5 other places",
+        creator_id: 1,
+        rating: 4.7,
+        city: "San Francisco",
+        Price: 4.5,
+        imagest: [
+          'https://www.opentable.com/img/restimages/107257.jpg',
+          'https://www.opentable.com/img/restimages/107257.jpg',
+          'https://www.opentable.com/img/restimages/107257.jpg'
+          ...
+        ]
       },
-      3: {
-        id: 3,
-        body: "mayhaps I will sleep for the winter",
-        author_id: 25,
-        likes: 16,
-        current_user_likes: true
-      }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+        username: "sushimaster21",
+        email: "emailme@emails.com"
       }
       23: {
         id: 23,
-        username: "blue_parakeet",
-        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
+        username: "taiter",
+        email: "DONTemailme@emails.com"
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        username: "Oona Tempest",
+        email: "sushitime@geeemails.com"
       }
     }
   },
@@ -48,13 +55,13 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    restaurantform: ["need to name it"],
   },
   session: {
     currentUser: {
-      id: 57,
-      username: "blue_hawk",
-      img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
+      id: 25,
+      username: "Oona Tempest",
+      email: "sushitime@geeemails.com"
     }
   }
 }
