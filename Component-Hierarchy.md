@@ -1,8 +1,8 @@
 ## Functional Component Hierarchy
 * ```Root```
-** ```App```
-*** ```NavBar```
-*** ```Main```
+ * ```App```
+  * ```NavBar```
+  * ```Main```
 
 ## NavBar
 * ```NavBar```
