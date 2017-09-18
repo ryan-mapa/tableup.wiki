@@ -7,6 +7,6 @@ Welcome to the tableup wiki!
 * [MVP list](https://github.com/ryan-mapa/tableup/wiki/MVP-List)
 * [Wireframes](linky)
 * [Component Hierarchy](linky)
-* [Sample State](linky)
+* [Sample State](https://github.com/ryan-mapa/tableup/wiki/State-Shape-Sample)
 * [Routes](linky)
 * [Schema](linky)
