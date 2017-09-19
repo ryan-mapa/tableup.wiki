@@ -53,3 +53,12 @@
 | rating        | integer   | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
+
+## Favorites
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id       | integer   | not null, indexed, foreign key |
+| restaurant_id | integer   | not null, indexed, foreign key |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
