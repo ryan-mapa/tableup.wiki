@@ -33,6 +33,14 @@
     * Route: ```/#/restaurants/new```
     * State: errors.restaurantForm
 
+## Reservations
+* ```reservationsIndex```
+    * Route: ```/#/user/:userId```
+
+## Favorites
+* ```favoritesIndex```
+    * Route: ```/#/user/:userId```
+
 ## Session
 * ```SessionFormContainer``` + ```SessionForm```
     * Route: ```/#/login``` and ```/#/signup```
